@@ -44,6 +44,7 @@
 ---
 
 ### 📌 Featured Repositories
+* **[NetPulse](https://github.com/FadliSutaji/NetPulse)** — Proyek tim untuk memantau VPS dan VM melalui dashboard Next.js, dengan telemetri FastAPI dan TimescaleDB, Terminal SSH berbasis web, serta integrasi notifikasi Telegram.
 * 🌐 **[it-infra-lab](https://github.com/FadliSutaji/it-infra-lab):** Dokumentasi 12 Modul Laboratorium Jaringan Enterprise (BGP Peering, OSPF 24-Router, Dual-ISP Failover, LACP Bonding, Cisco Hardening).
 * ⚡ **[Weldguard](https://github.com/FadliSutaji/Weldguard):** Sistem keselamatan kerja IoT & AI deteksi APD berbasis FastAPI, WebSocket real-time, K3s Kubernetes di VPS, dan kontrol relay Arduino.
 

@@ -63,3 +63,15 @@ A monitoring agent sends CPU, memory and heartbeat data to FastAPI. The dashboar
 **Development & IoT:** Python, FastAPI, Arduino/ESP32, Git
 
 Explore more of my work at **[sutaji.web.id](https://sutaji.web.id)**.
+
+<!-- portfolio-stats -->
+## Portfolio visitors
+
+**Unique visitors: 1** to [sutaji.web.id](https://sutaji.web.id) in the last 30 days.
+
+| Country | Visitors |
+| --- | ---: |
+| Indonesia | 1 |
+
+Updated 2026-12-11 UTC · [Public Umami dashboard](https://cloud.umami.is/share/QllnqQt4nptsYqj0)
+<!-- /portfolio-stats -->

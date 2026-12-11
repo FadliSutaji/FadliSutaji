@@ -1,4 +1,4 @@
-[![Explore Fadli's portfolio: networking labs, server monitoring and industrial IoT](assets/lab-tour.jpg)](https://sutaji.web.id)
+[![Explore Fadli's portfolio: networking labs, server monitoring and industrial IoT](assets/atelier.png)](https://sutaji.web.id)
 
 <div align="center">
 

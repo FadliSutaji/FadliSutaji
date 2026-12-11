@@ -7,7 +7,11 @@
 **Internet Engineering Technology student at Universitas Gadjah Mada**  
 Networking · Cloud Infrastructure · Industrial IoT
 
-[🌐 Portfolio](https://sutaji.web.id) · [LinkedIn](https://www.linkedin.com/in/fadlis/) · [Email](mailto:fadlisutaji@gmail.com)
+[![Visit my portfolio at sutaji.web.id](https://img.shields.io/badge/PORTFOLIO-sutaji.web.id-9DE2CE?style=for-the-badge&labelColor=112427)](https://sutaji.web.id)
+
+[![Instagram](https://img.shields.io/badge/Instagram-92265B?style=flat-square&logo=instagram&logoColor=white)](https://www.instagram.com/fadlistji/)
+<a href="https://www.linkedin.com/in/fadlis/"><img src="https://skillicons.dev/icons?i=linkedin" height="22" alt="LinkedIn" /></a>
+[![Email me](https://img.shields.io/badge/Email_me-87352C?style=flat-square&logo=gmail&logoColor=white)](mailto:fadlisutaji@gmail.com)
 
 </div>
 
@@ -46,8 +50,16 @@ A monitoring agent sends CPU, memory and heartbeat data to FastAPI. The dashboar
 
 ## Tools and interests
 
+![MikroTik](https://img.shields.io/badge/MikroTik-293747?logo=mikrotik&logoColor=white) ![Cisco](https://img.shields.io/badge/Cisco-005073?logo=cisco&logoColor=white)
+
 **Networking:** MikroTik RouterOS, Cisco IOS, VLANs, OSPF, BGP, failover  
+
+![Linux, Docker and Kubernetes](https://skillicons.dev/icons?i=linux,docker,kubernetes)
+
 **Infrastructure:** Linux, Docker, Kubernetes/K3s, cloud and VPS deployment  
+
+![Python, FastAPI, Arduino and Git](https://skillicons.dev/icons?i=python,fastapi,arduino,git)
+
 **Development & IoT:** Python, FastAPI, Arduino/ESP32, Git
 
 Explore more of my work at **[sutaji.web.id](https://sutaji.web.id)**.

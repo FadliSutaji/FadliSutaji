@@ -2,51 +2,27 @@
 
 # Hi, I'm Fadli Sutaji Muidita 👋
 
-📍 **Yogyakarta, Indonesia** &nbsp;|&nbsp; 🎓 **Universitas Gadjah Mada**
+**Internet Engineering Technology student at Universitas Gadjah Mada**  
+Networking · Cloud Infrastructure · Industrial IoT
 
-<br/>
-
-<!-- Social Media Buttons -->
-[![LINKEDIN](https://img.shields.io/badge/LINKEDIN-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/fadlis/)
-[![INSTAGRAM](https://img.shields.io/badge/INSTAGRAM-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/fadlistji/)
-[![EMAIL](https://img.shields.io/badge/EMAIL-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:fadlisutaji@gmail.com)
-[![GITHUB](https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/FadliSutaji)
+[🌐 Portfolio](https://sutaji.web.id) · [LinkedIn](https://www.linkedin.com/in/fadlis/) · [Email](mailto:fadlisutaji@gmail.com)
 
 </div>
 
----
+## About me
 
-### 👨‍💻 About Me
-- 🎓 **D-IV Teknologi Rekayasa Internet** (Internet Engineering Technology) student at **Sekolah Vokasi, Universitas Gadjah Mada (UGM)**.
-- 🖧 Passionate about **Enterprise Networking**, **High Availability (Failover & LACP Bonding)**, **Routing (OSPF & BGP)**, and **Network Security**.
-- ☁️ Experienced in configuring **MikroTik RouterOS**, **Cisco IOS**, and deploying edge/cloud workloads with **Linux (Ubuntu Server)** & **Kubernetes (K3s)**.
+I'm an Internet Engineering Technology student interested in building and understanding network infrastructure, cloud services, and connected industrial systems. I document my labs and projects to share what I learn along the way.
 
----
+## Featured projects
 
-### 🛠️ Tech Stack & Tools
+- **[IT Infrastructure Lab](https://github.com/FadliSutaji/it-infra-lab)** — A collection of MikroTik and Cisco networking labs covering routing, VLANs, dual-ISP failover, and link aggregation.
+- **[NetPulse](https://github.com/FadliSutaji/NetPulse)** — A team-built server monitoring platform with a Next.js dashboard, FastAPI backend, telemetry, and a browser-based SSH terminal. I worked as project lead and on the core backend.
+- **[WeldGuard](https://github.com/FadliSutaji/Weldguard)** — An Industrial IoT project exploring welding safety through PPE detection, connected devices, and a relay interlock.
 
-<!-- Modern Icon Grid -->
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=linux,ubuntu,python,docker,kubernetes,fastapi,git,github,vscode,arduino,raspberrypi,nginx" />
-</p>
+## Tools and interests
 
-<!-- Networking Core Badges -->
-<p align="center">
-  <img src="https://img.shields.io/badge/MikroTik_RouterOS-24292e?style=for-the-badge&logo=mikrotik&logoColor=white" />
-  <img src="https://img.shields.io/badge/Cisco_IOS-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white" />
-  <img src="https://img.shields.io/badge/Packet_Tracer-005A9C?style=for-the-badge&logo=cisco&logoColor=white" />
-</p>
+**Networking:** MikroTik RouterOS, Cisco IOS, VLANs, OSPF, BGP, failover  
+**Infrastructure:** Linux, Docker, Kubernetes/K3s, cloud and VPS deployment  
+**Development & IoT:** Python, FastAPI, Arduino/ESP32, Git
 
-* **Routing & Switching:** OSPF (Backbone & Mesh), BGP Multi-AS, RIPv2, Static Routing, VLAN 802.1Q, Router-on-a-Stick.
-* **Redundancy & Security:** Dual-ISP Automatic Failover, LACP Bonding (802.3ad), Stateful Firewall Filter, EoIP Tunnel, PPTP VPN, Cisco Port Security & SSH v2.
-* **Core Services:** Simple Queue QoS, PCQ, Captive Portal Hotspot, DHCP Server/Relay, DNS Resolver, VLSM / Subnetting.
-
----
-
-### 📌 Featured Repositories
-* **[NetPulse](https://github.com/FadliSutaji/NetPulse)** — Proyek tim untuk memantau VPS dan VM melalui dashboard Next.js, dengan telemetri FastAPI dan TimescaleDB, Terminal SSH berbasis web, serta integrasi notifikasi Telegram.
-* 🌐 **[it-infra-lab](https://github.com/FadliSutaji/it-infra-lab):** Dokumentasi 12 Modul Laboratorium Jaringan Enterprise (BGP Peering, OSPF 24-Router, Dual-ISP Failover, LACP Bonding, Cisco Hardening).
-* ⚡ **[Weldguard](https://github.com/FadliSutaji/Weldguard):** Sistem keselamatan kerja IoT & AI deteksi APD berbasis FastAPI, WebSocket real-time, K3s Kubernetes di VPS, dan kontrol relay Arduino.
-
----
-
+Explore more of my work at **[sutaji.web.id](https://sutaji.web.id)**.

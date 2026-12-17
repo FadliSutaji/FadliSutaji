@@ -74,8 +74,8 @@ Explore more of my work at **[sutaji.web.id](https://sutaji.web.id)**.
 | Indonesia | 16 |
 | United States | 7 |
 | China | 2 |
-| France | 1 |
 | Canada | 1 |
+| France | 1 |
 
-Updated 2026-12-16 UTC · [Public Umami dashboard](https://cloud.umami.is/share/QllnqQt4nptsYqj0)
+Updated 2026-12-17 UTC · [Public Umami dashboard](https://cloud.umami.is/share/QllnqQt4nptsYqj0)
 <!-- /portfolio-stats -->

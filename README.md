@@ -67,15 +67,16 @@ Explore more of my work at **[sutaji.web.id](https://sutaji.web.id)**.
 <!-- portfolio-stats -->
 ## Portfolio visitors
 
-**Unique visitors: 65** to [sutaji.web.id](https://sutaji.web.id) in the last 30 days.
+**Unique visitors: 66** to [sutaji.web.id](https://sutaji.web.id) in the last 30 days.
 
 | Country | Visitors |
 | --- | ---: |
 | Indonesia | 38 |
 | United States | 21 |
 | China | 4 |
+| Poland | 1 |
 | France | 1 |
 | Canada | 1 |
 
-Updated 2026-12-31 UTC · [Public Umami dashboard](https://cloud.umami.is/share/QllnqQt4nptsYqj0)
+Updated 2027-01-01 UTC · [Public Umami dashboard](https://cloud.umami.is/share/QllnqQt4nptsYqj0)
 <!-- /portfolio-stats -->
